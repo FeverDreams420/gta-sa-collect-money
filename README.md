@@ -1,6 +1,6 @@
 # Collect Money for GTA San Andreas
 
-Press **F7** for a mouse menu that collects the cash waiting at every property you own, from anywhere on the map.
+Press **F7** for a mouse menu that collects the money from **every property you own across the whole map**, all at once. It doesn't matter where you are or how far away the properties are.
 
 ## Requirements
 
@@ -26,7 +26,7 @@ To use another key, change `FKey` in `CollectMoney.ini` to a number from 1 to 12
 
 ## How it works
 
-The game only adds up a property's income while you are near it, then catches up when you arrive. The mod does the same catch-up calculation for every property, up to each one's normal limit, so distant properties pay in full.
+The mod goes through every property you own on the map and pays you everything each one owes, up to the game's normal limit for that property. You never have to visit them. Only property income is collected, not cash dropped on the street.
 
 ## Build
 
