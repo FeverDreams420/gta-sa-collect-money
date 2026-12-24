@@ -9,8 +9,9 @@ Press **F7** for a mouse menu that collects the cash waiting at every property y
 
 ## Install
 
-1. Copy `CollectMoney.asi` and `CollectMoney.ini` into the folder that contains `gta_sa.exe`.
-2. Start the game, load a save and press F7.
+1. Download the zip from the [latest release](https://github.com/FeverDreams420/gta-sa-collect-money/releases/latest) and extract it.
+2. Drag the two files from the folder inside into the folder that contains `gta_sa.exe`.
+3. Start the game, load a save and press F7.
 
 Make a separate save before trying it. To uninstall, delete the two files.
 
